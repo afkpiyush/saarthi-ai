@@ -4,11 +4,11 @@
 
 ---
 
-## 📹 Recorded Hackathon Demo Video
+## 🌐 Live Web Deployment & Demo Video
 
-The official submission demo video is saved in your project folder:
-- **Project Folder Path:** [saarthi_demo_video.webp](file:///c:/Users/piyus/Desktop/hackathon%202/saarthi_demo_video.webp)
-- **Artifact Directory Path:** [saarthi_hackathon_submission_demo.webp](file:///C:/Users/piyus/.gemini/antigravity-ide/brain/069ae025-43c7-4d31-91da-df4192ac1eb2/saarthi_hackathon_submission_demo_1787955670794.webp)
+- **Live Web Application:** [https://afkpiyush.github.io/saarthi-ai/](https://afkpiyush.github.io/saarthi-ai/)
+- **GitHub Repository:** [https://github.com/afkpiyush/saarthi-ai](https://github.com/afkpiyush/saarthi-ai)
+- **Local Submission Video:** [saarthi_demo_video.webp](file:///c:/Users/piyus/Desktop/hackathon%202/saarthi_demo_video.webp)
 
 ![Saarthi Submission Demo Video](file:///C:/Users/piyus/.gemini/antigravity-ide/brain/069ae025-43c7-4d31-91da-df4192ac1eb2/saarthi_hackathon_submission_demo_1787955670794.webp)
 
