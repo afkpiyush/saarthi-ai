@@ -6,7 +6,8 @@
 
 ## 🌐 Live Web Deployment & Demo Video
 
-- **Live Web Application:** [https://afkpiyush.github.io/saarthi-ai/](https://afkpiyush.github.io/saarthi-ai/)
+- **Live Firebase Hosting App:** [https://saarthi-ai-2026.web.app](https://saarthi-ai-2026.web.app)
+- **Live GitHub Pages App:** [https://afkpiyush.github.io/saarthi-ai/](https://afkpiyush.github.io/saarthi-ai/)
 - **GitHub Repository:** [https://github.com/afkpiyush/saarthi-ai](https://github.com/afkpiyush/saarthi-ai)
 - **Local Submission Video:** [saarthi_demo_video.webp](file:///c:/Users/piyus/Desktop/hackathon%202/saarthi_demo_video.webp)
 
